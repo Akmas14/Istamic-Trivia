@@ -25,13 +25,14 @@ export function useDailyPuzzle(dateKey: string): UseDailyPuzzleResult {
       setError(null);
 
       const monthKey = dateKey.slice(0, 7) || getLocalMonthKey();
+      const baseUrl = import.meta.env.BASE_URL;
 
       try {
-        let res = await fetch(`/puzzles/${monthKey}.JSON`);
+        let res = await fetch(`${baseUrl}puzzles/${monthKey}.JSON`);
 
         // Fallback to December 2026 sample pack if current month JSON isn't added yet
         if (!res.ok) {
-          res = await fetch('/puzzles/2026-12.JSON');
+          res = await fetch(`${baseUrl}puzzles/2026-12.JSON`);
         }
 
         if (!res.ok) {

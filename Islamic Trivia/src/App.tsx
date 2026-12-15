@@ -113,7 +113,7 @@ export function App() {
   );
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="min-h-dvh bg-[#FAF7F2] text-[#1C1917]">
         <Header
           lang={lang}
