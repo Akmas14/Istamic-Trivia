@@ -1,0 +1,341 @@
+{
+  "month": "2026-12",
+  "puzzles": {
+    "2026-12-15": {
+      "puzzleNumber": 1,
+      "crossword": {
+        "title": "الكلمات المتقاطعة المصغرة",
+        "solution": [
+          ["م", "ع", "ا", "ذ", null],
+          ["ع", null, "ر", null, null],
+          ["ر", "م", "ض", "ا", "ن"],
+          ["ا", null, null, null, "ح"],
+          ["ج", "ب", "ر", "ي", "ل"]
+        ],
+        "clues": {
+          "across": [
+            {
+              "number": 1,
+              "row": 0,
+              "col": 0,
+              "length": 4,
+              "clue": "صحابي جليل أعلم الأمة بالحلال والحرام بعثه النبي ﷺ إلى اليمن"
+            },
+            {
+              "number": 3,
+              "row": 2,
+              "col": 0,
+              "length": 5,
+              "clue": "شهر الصيام الذي أُنزل فيه القرآن الكريم"
+            },
+            {
+              "number": 5,
+              "row": 4,
+              "col": 0,
+              "length": 5,
+              "clue": "الملك الموكل بتبليغ الوحي إلى الأنبياء"
+            }
+          ],
+          "down": [
+            {
+              "number": 1,
+              "row": 0,
+              "col": 0,
+              "length": 5,
+              "clue": "صعود النبي ﷺ من بيت المقدس إلى السماوات العلا"
+            },
+            {
+              "number": 2,
+              "row": 0,
+              "col": 2,
+              "length": 3,
+              "clue": "الكوكب الذي نستخلف فيه وذُكر كثيراً في القرآن"
+            },
+            {
+              "number": 4,
+              "row": 2,
+              "col": 4,
+              "length": 3,
+              "clue": "سورة في القرآن سُميت باسم حشرة يخرج من بطونها شراب فيه شفاء"
+            }
+          ]
+        }
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "topic": { "en": "Seerah", "ar": "السيرة النبوية" },
+          "question": {
+            "en": "In which year CE did the Hijrah (migration to Madinah) take place?",
+            "ar": "في أي عام ميلادي حدثت الهجرة النبوية إلى المدينة المنورة؟"
+          },
+          "options": {
+            "en": ["610 CE", "622 CE", "624 CE", "632 CE"],
+            "ar": ["٦١٠ م", "٦٢٢ م", "٦٢٤ م", "٦٣٢ م"]
+          },
+          "correctIndex": 1,
+          "explanation": {
+            "en": "The Prophet Muhammad ﷺ migrated from Makkah to Madinah in 622 CE, which became Year 1 of the Islamic Hijri calendar.",
+            "ar": "هاجر النبي محمد ﷺ من مكة إلى المدينة المنورة عام ٦٢٢ ميلادي، وهو الحدث الذي أُرخ به بداية التقويم الهجري."
+          },
+          "reference": {
+            "en": "Reference: Sahih al-Bukhari, Book of the Merits of the Helpers (Al-Ansar)",
+            "ar": "المصدر: صحيح البخاري، كتاب مناقب الأنصار"
+          }
+        },
+        {
+          "id": 2,
+          "topic": { "en": "Quran", "ar": "القرآن الكريم" },
+          "question": {
+            "en": "Which Surah of the Quran does not begin with Bismillah?",
+            "ar": "ما السورة الوحيدة في القرآن الكريم التي لا تبدأ بالبسملة؟"
+          },
+          "options": {
+            "en": ["Surah Al-Anfal", "Surah At-Tawbah", "Surah Al-Kahf", "Surah An-Naml"],
+            "ar": ["سورة الأنفال", "سورة التوبة", "سورة الكهف", "سورة النمل"]
+          },
+          "correctIndex": 1,
+          "explanation": {
+            "en": "Surah At-Tawbah (Chapter 9) is the only Surah without Bismillah at its start, while Surah An-Naml mentions it twice.",
+            "ar": "سورة التوبة هي السورة الوحيدة التي لا تُستفتح بالبسملة، بينما وردت البسملة مرتين في سورة النمل."
+          },
+          "reference": {
+            "en": "Reference: Surah At-Tawbah (Chapter 9) & Surah An-Naml (27:30)",
+            "ar": "المصدر: سورة التوبة (السورة ٩) وسورة النمل (الآية ٣٠)"
+          }
+        },
+        {
+          "id": 3,
+          "topic": { "en": "Prophets", "ar": "قصص الأنبياء" },
+          "question": {
+            "en": "Which Prophet is known by the title 'Khalilullah' (Close Friend of Allah)?",
+            "ar": "من النبي الذي لُقب بـ «خليل الله»؟"
+          },
+          "options": {
+            "en": ["Prophet Musa (AS)", "Prophet Isa (AS)", "Prophet Ibrahim (AS)", "Prophet Nuh (AS)"],
+            "ar": ["النبي موسى عليه السلام", "النبي عيسى عليه السلام", "النبي إبراهيم عليه السلام", "النبي نوح عليه السلام"]
+          },
+          "correctIndex": 2,
+          "explanation": {
+            "en": "The Quran specifically honors Prophet Ibrahim (AS) by stating that Allah took him as a close friend (Khalil).",
+            "ar": "شرّف الله نبيه إبراهيم عليه السلام في القرآن الكريم بأن اتخذه خليلاً."
+          },
+          "reference": {
+            "en": "Reference: Surah An-Nisa (4:125)",
+            "ar": "المصدر: سورة النساء (الآية ١٢٥)"
+          }
+        },
+        {
+          "id": 4,
+          "topic": { "en": "Companions", "ar": "الصحابة" },
+          "question": {
+            "en": "Who was the first Muezzin (caller to prayer) in Islam?",
+            "ar": "من هو أول مؤذن في الإسلام؟"
+          },
+          "options": {
+            "en": ["Bilal ibn Rabah (RA)", "Salman al-Farisi (RA)", "Zayd ibn Harithah (RA)", "Abdullah ibn Mas'ud (RA)"],
+            "ar": ["بلال بن رباح رضي الله عنه", "سلمان الفارسي رضي الله عنه", "زيد بن حارثة رضي الله عنه", "عبد الله بن مسعود رضي الله عنه"]
+          },
+          "correctIndex": 0,
+          "explanation": {
+            "en": "Bilal ibn Rabah (RA) was chosen by the Prophet ﷺ to call the Adhan because of his clear, resonant voice and steadfast faith.",
+            "ar": "اختار النبي ﷺ بلال بن رباح رضي الله عنه ليرفع الأذان لندى صوته وثبات إيمانه."
+          },
+          "reference": {
+            "en": "Reference: Sunan Abi Dawud, Book of Prayer (Adhan)",
+            "ar": "المصدر: سنن أبي داود، كتاب الصلاة (باب بدء الأذان)"
+          }
+        },
+        {
+          "id": 5,
+          "topic": { "en": "Worship", "ar": "العبادات" },
+          "question": {
+            "en": "During which Islamic month is the annual pilgrimage of Hajj performed?",
+            "ar": "في أي شهر هجري تُؤدى مناسك الحج؟"
+          },
+          "options": {
+            "en": ["Ramadan", "Shawwal", "Dhul-Qi'dah", "Dhul-Hijjah"],
+            "ar": ["رمضان", "شوال", "ذو القعدة", "ذو الحجة"]
+          },
+          "correctIndex": 3,
+          "explanation": {
+            "en": "The primary rites of Hajj occur between the 8th and 12th/13th days of Dhul-Hijjah, the twelfth month of the Hijri calendar.",
+            "ar": "تُؤدى مناسك الحج الأساسية بين اليوم الثامن والثالث عشر من شهر ذي الحجة، وهو الشهر الثاني عشر في التقويم الهجري."
+          },
+          "reference": {
+            "en": "Reference: Surah Al-Baqarah (2:197)",
+            "ar": "المصدر: سورة البقرة (الآية ١٩٧)"
+          }
+        }
+      ]
+    },
+    "2026-12-16": {
+      "puzzleNumber": 2,
+      "crossword": {
+        "title": "الكلمات المتقاطعة المصغرة",
+        "solution": [
+          ["ا", "ذ", "ا", "ن", null],
+          ["س", null, "د", null, null],
+          ["ل", "ق", "م", "ا", "ن"],
+          ["ا", null, null, null, "ي"],
+          ["م", "د", "ي", "ن", "ة"]
+        ],
+        "clues": {
+          "across": [
+            {
+              "number": 1,
+              "row": 0,
+              "col": 0,
+              "length": 4,
+              "clue": "النداء الشرعي لدخول وقت الصلاة المفروضة"
+            },
+            {
+              "number": 3,
+              "row": 2,
+              "col": 0,
+              "length": 5,
+              "clue": "رجل حكيم سُميت باسمه سورة في القرآن الكريم"
+            },
+            {
+              "number": 5,
+              "row": 4,
+              "col": 0,
+              "length": 5,
+              "clue": "طيبة المنورة، دار الهجرة ومثوى النبي ﷺ"
+            }
+          ],
+          "down": [
+            {
+              "number": 1,
+              "row": 0,
+              "col": 0,
+              "length": 5,
+              "clue": "الدين الحنيف الذي أتم الله به الرسالات"
+            },
+            {
+              "number": 2,
+              "row": 0,
+              "col": 2,
+              "length": 3,
+              "clue": "أبو البشر وأول الأنبياء عليهم السلام"
+            },
+            {
+              "number": 4,
+              "row": 2,
+              "col": 4,
+              "length": 3,
+              "clue": "محلها القلب وبها تصح العبادات والأعمال"
+            }
+          ]
+        }
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "topic": { "en": "Quran", "ar": "القرآن الكريم" },
+          "question": {
+            "en": "What is the longest Surah in the Quran?",
+            "ar": "ما هي أطول سورة في القرآن الكريم؟"
+          },
+          "options": {
+            "en": ["Surah Al-Imran", "Surah Al-Baqarah", "Surah An-Nisa", "Surah Al-A'raf"],
+            "ar": ["سورة آل عمران", "سورة البقرة", "سورة النساء", "سورة الأعراف"]
+          },
+          "correctIndex": 1,
+          "explanation": {
+            "en": "Surah Al-Baqarah is the longest chapter of the Quran with 286 verses, revealed in Madinah.",
+            "ar": "سورة البقرة هي أطول سور القرآن الكريم وتضم ٢٨٦ آية، وهي سورة مدنية."
+          },
+          "reference": {
+            "en": "Reference: Surah Al-Baqarah (Chapter 2, 286 verses)",
+            "ar": "المصدر: سورة البقرة (السورة ٢، ٢٨٦ آية)"
+          }
+        },
+        {
+          "id": 2,
+          "topic": { "en": "Hadith", "ar": "الحديث الشريف" },
+          "question": {
+            "en": "According to a famous opening Hadith in Sahih al-Bukhari, actions are judged primarily by what?",
+            "ar": "وفقاً للحديث الشهير الذي استُهل به صحيح البخاري، بماذا تُقاس الأعمال؟"
+          },
+          "options": {
+            "en": ["Wealth", "Intentions", "Speed", "Fame"],
+            "ar": ["بالمال", "بالنيات", "بالسرعة", "بالشهرة"]
+          },
+          "correctIndex": 1,
+          "explanation": {
+            "en": "The Hadith narrated by Umar ibn al-Khattab (RA) teaches that the validity and reward of deeds depend on sincere intention.",
+            "ar": "يُبيّن الحديث المروي عن عمر بن الخطاب رضي الله عنه أن صحة الأعمال وثوابها مرتبطان بإخلاص النية."
+          },
+          "reference": {
+            "en": "Reference: Sahih al-Bukhari (Hadith 1) & Sahih Muslim (1907)",
+            "ar": "المصدر: صحيح البخاري (حديث ١) وصحيح مسلم (١٩٠٧)"
+          }
+        },
+        {
+          "id": 3,
+          "topic": { "en": "History", "ar": "التاريخ الإسلامي" },
+          "question": {
+            "en": "Which mosque was the very first mosque built in Islam?",
+            "ar": "ما هو أول مسجد بُني في الإسلام؟"
+          },
+          "options": {
+            "en": ["Masjid Quba", "Masjid al-Qiblatayn", "Masjid al-Khaif", "Masjid al-Ghamamah"],
+            "ar": ["مسجد قباء", "مسجد القبلتين", "مسجد الخيف", "مسجد الغمامة"]
+          },
+          "correctIndex": 0,
+          "explanation": {
+            "en": "The Prophet ﷺ established Masjid Quba on the outskirts of Madinah immediately upon arriving during the Hijrah.",
+            "ar": "أسس النبي ﷺ مسجد قباء في ضواحي المدينة المنورة فور وصوله إليها في الهجرة."
+          },
+          "reference": {
+            "en": "Reference: Surah At-Tawbah (9:108) & Sahih al-Bukhari",
+            "ar": "المصدر: سورة التوبة (الآية ١٠٨) وصحيح البخاري"
+          }
+        },
+        {
+          "id": 4,
+          "topic": { "en": "Seerah", "ar": "السيرة النبوية" },
+          "question": {
+            "en": "In which cave did the Prophet ﷺ receive the very first revelation?",
+            "ar": "في أي غار نزل الوحي لأول مرة على النبي ﷺ؟"
+          },
+          "options": {
+            "en": ["Cave of Thawr", "Cave of Hira", "Cave of Uhud", "Cave of Safa"],
+            "ar": ["غار ثور", "غار حراء", "غار أحد", "غار الصفا"]
+          },
+          "correctIndex": 1,
+          "explanation": {
+            "en": "Angel Jibril (AS) brought the first verses of Surah Al-Alaq to the Prophet ﷺ while he was in devotion at Cave Hira on Jabal al-Nour.",
+            "ar": "نزل جبريل عليه السلام بأولى آيات سورة العلق على النبي ﷺ أثناء تعبده في غار حراء بجبل النور."
+          },
+          "reference": {
+            "en": "Reference: Sahih al-Bukhari, Book of Revelation",
+            "ar": "المصدر: صحيح البخاري، كتاب بدء الوحي"
+          }
+        },
+        {
+          "id": 5,
+          "topic": { "en": "Prophets", "ar": "قصص الأنبياء" },
+          "question": {
+            "en": "Which Prophet was swallowed by a great whale and praised Allah from its belly?",
+            "ar": "من النبي الذي التقمه الحوت فسبّح الله في بطنه؟"
+          },
+          "options": {
+            "en": ["Prophet Dawud (AS)", "Prophet Yunus (AS)", "Prophet Yusuf (AS)", "Prophet Sulaiman (AS)"],
+            "ar": ["النبي داود عليه السلام", "النبي يونس عليه السلام", "النبي يوسف عليه السلام", "النبي سليمان عليه السلام"]
+          },
+          "correctIndex": 1,
+          "explanation": {
+            "en": "Prophet Yunus (AS) called out in repentance and glorification of Allah from the darkness of the whale, and Allah rescued him.",
+            "ar": "نادى النبي يونس عليه السلام ربه بالتسبيح والتوبة في ظلمات بطن الحوت فاستجاب الله له ونجّاه."
+          },
+          "reference": {
+            "en": "Reference: Surah Al-Anbiya (21:87–88) & Surah As-Saffat (37:142–145)",
+            "ar": "المصدر: سورة الأنبياء (٨٧–٨٨) وسورة الصافات (١٤٢–١٤٥)"
+          }
+        }
+      ]
+    }
+  }
+}
